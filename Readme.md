@@ -1,6 +1,5 @@
 # 📄 `README.md`
 
-````markdown
 # Disto 🎭  
 **Meme-powered TODO app with social accountability**
 
@@ -127,5 +126,6 @@ Let’s make failing fun (and maybe a little embarrassing 😅).
 ---
 
 ## 📌 Repo
+
 
 🔗 [Disto on GitHub](https://github.com/BishopOdedeyi/Disto)
